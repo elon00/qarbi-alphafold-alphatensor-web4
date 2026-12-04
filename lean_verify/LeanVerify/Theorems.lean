@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qarbi_alphafold_alphatensor_web4_reentrancy_blocked
+#print axioms qarbi_alphafold_alphatensor_web4_underpaid_rejected
+#print axioms qarbi_alphafold_alphatensor_web4_zero_owner_rejected
+#print axioms qarbi_alphafold_alphatensor_web4_mint_preserves_cap
+#print axioms qarbi_alphafold_alphatensor_web4_mint_conserves_supply_diff
+end LeanVerify
